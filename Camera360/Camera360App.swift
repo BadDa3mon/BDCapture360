@@ -1,10 +1,3 @@
-//
-//  Camera360App.swift
-//  Camera360
-//
-//  Created by Pavel Padero on 26.02.26.
-//
-
 import SwiftUI
 
 @main
